@@ -1,0 +1,379 @@
+Code,Service
+2275,United Bank Limited (UBL) - Historical
+8257,United Bank Limited (UBL) - Balance Inquiry & Omni
+8258,United Bank Limited (UBL) - Funds & Services
+8657,United Bank Limited (UBL) - Additional Services
+18257,United Bank Limited (UBL) - Extended Service
+18258,United Bank Limited (UBL) - Extended Service
+18259,United Bank Limited (UBL) - Extended Service
+4250,Habib Bank Limited (HBL) - Complaints
+8425,Habib Bank Limited (HBL) - Konnect Account Opening
+9181,Faysal Bank - SMS Banking & Account Services
+6222,MCB Bank - SMS Alerts & Balance Inquiry
+8627,National Bank of Pakistan (NBP) - Mobile App Registration
+3737,Easypaisa - Telenor Pakistan
+9080,Allied Bank
+9355,Habib Metro Bank
+8558,JazzCash - Mobilink Jazz
+6262,JS Bank
+8079,Meezan Bank
+8287,Bank Alfalah
+8333,Bank Alfalah (Alternative)
+8700,Summit Bank
+8870,Askari Bank
+8888,First Women Bank Limited
+8890,Sadapay
+8900,Faysal Bank
+8987,Sindh Bank Limited
+9200,Allied Bank Limited (ABL)
+9300,Soneri Bank
+9400,Bank of Punjab (BOP)
+9500,Standard Chartered Bank Pakistan
+9600,Habib Metropolitan Bank
+9700,Bank of Khyber
+9800,Silk Bank
+9900,Dubai Islamic Bank Pakistan
+9966,Standard Chartered Bank
+2200,Samba Bank (now part of JS Bank)
+3300,KASB Bank
+4400,NIB Bank
+5500,Burj Bank
+6600,Bank Islami Pakistan
+7700,Al Baraka Bank Pakistan
+1100,Industrial Development Bank of Pakistan
+1200,SME Bank
+1300,Punjab Provincial Cooperative Bank
+1400,Zarai Taraqiati Bank Limited (ZTBL)
+1500,The Bank of Tokyo-Mitsubishi UFJ
+1600,Citi Bank
+1700,Deutsche Bank
+1800,HSBC Bank Middle East Limited
+503,Mobilink Collect Call - Jazz
+902,Ufone Collect Call
+911,Zong Loan Service
+8761,My Telenor - Telenor Pakistan
+8116,Nayatel
+9100,Pakistan Telecommunication Company Limited (PTCL)
+8200,StormFiber
+8300,Cybernet
+7000,Worldcall
+8000,Linkdotnet
+8400,Optix
+8500,Connect Communication
+8600,Fiberlink
+8700,COMSATS Internet Services
+8800,Wateen Telecom
+8900,Qubee (Wi-tribe)
+9000,Multinet Pakistan
+9200,TransWorld Associates
+9300,Brain Telecommunication
+9400,Nexlinx
+9500,Micronet Broadband
+9600,Supernet
+9700,Wi-tribe Pakistan
+9800,Paknet
+9900,Dancom
+1100,LanKa
+1200,Telecard
+1300,Diyalo
+1400,Ufone 4G Internet
+1500,Jazz 4G Internet
+1600,Telenor 4G Internet
+1700,Zong 4G Internet
+1800,Fiber Home Pakistan
+1900,Glownet
+1166,COVID CNIC Details
+6255,Bakhabar Kissan - Agriculture Information
+7000,NADRA Citizen Verification
+8012,Traffic Challan KPK
+8300,NADRA Election System Verification
+8400,NADRA Identity Applications Tracking
+8484,PTA Mobile IMEI Pairing
+8500,Prime Minister National Health Program
+8632,Complaint Resolution
+8666,Citizen Portal Pakistan
+9100,E-Khidmat Markaz
+9777,NADRA Pakistan Card
+9888,NADRA Flood Beneficiaries Verification/Watan Card
+9988,Passport Tracking System - DGI&P
+1717,Police Emergency Response
+1122,Rescue Services Punjab
+1915,Emergency Response Helpline
+8001,Prime Minister Youth Program
+8002,Benazir Income Support Program (BISP)
+8171,Ehsaas Emergency Cash Program
+8200,National Database Registration Authority
+8600,Federal Investigation Agency (FIA)
+8700,Securities and Exchange Commission of Pakistan (SECP)
+8800,Federal Board of Revenue (FBR)
+9000,Election Commission of Pakistan
+9200,Higher Education Commission (HEC)
+9300,Ministry of Interior
+9400,Ministry of Education
+9500,Ministry of Health
+9600,Pakistan Post Office Department
+9700,National Highway Authority
+3000,Sindh Police
+4000,Punjab Police
+5000,KPK Police
+6000,Balochistan Police
+7100,Islamabad Capital Territory Police
+7770,Shaukat Khanum Memorial Hospital
+9999,PM Flood Relief Fund
+8070,Aga Khan University Hospital
+8080,Indus Hospital
+8090,Fatimid Foundation
+8100,Patients Aid Association
+8200,Edhi Foundation
+8300,Chippa Welfare Association
+8400,Saylani Welfare Trust
+8500,JDC Foundation
+8600,Al-Khidmat Foundation
+8700,Imamia Medics International
+8800,Sindh Institute of Urology and Transplantation (SIUT)
+8900,National Institute of Cardiovascular Diseases (NICVD)
+9100,Pakistan Institute of Medical Sciences (PIMS)
+9200,Services Hospital Lahore
+9300,Civil Hospital Karachi
+9400,Lady Reading Hospital Peshawar
+9500,Nishtar Medical College and Hospital
+9600,Combined Military Hospital (CMH)
+9700,Armed Forces Institute of Cardiology (AFIC)
+9800,Lahore General Hospital
+1234,Jazz Services
+1709,Telenor Services
+3737,Telenor Easy Paisa
+4444,Ufone Services
+6611,Zong Services
+1000,Jazz Customer Care
+2000,Telenor Customer Care
+3000,Ufone Customer Care
+4000,Zong Customer Care
+5000,PTCL Customer Care
+6000,Nayatel Customer Care
+7000,Worldcall Customer Care
+8000,Linkdotnet Customer Care
+9000,Cybernet Customer Care
+9890,Call Courier
+8100,TCS (Tranzum Courier Services)
+8200,Leopards Courier
+8300,M&P Express
+8400,Blue-Ex
+8500,Pakistan Post
+8600,DHL Pakistan
+8700,FedEx Pakistan
+8800,UPS Pakistan
+8900,TNT Pakistan
+9000,Swyft Logistics
+8100,Unilever Pakistan
+8200,Nestlé Pakistan
+8300,Lucky Cement
+8400,Engro Corporation
+8500,Lucky Core Industries (formerly ICI Pakistan)
+8600,Lotte Chemical Pakistan
+8700,Packages Limited
+8800,Gul Ahmed Textile Mills
+8900,Nishat Mills
+9000,Fauji Fertilizer Company
+9100,Oil and Gas Development Company (OGDC)
+9200,Pakistan Petroleum Limited (PPL)
+9300,Mari Petroleum
+9400,Pakistan State Oil (PSO)
+9500,Shell Pakistan
+9600,Total Parco
+9700,Attock Petroleum
+9800,Habib Sugar Mills
+9900,Al-Karam Textile Mills
+2100,Sitara Chemical Industries
+2200,Colgate-Palmolive Pakistan
+2300,Reckitt Benckiser Pakistan
+2400,GlaxoSmithKline Pakistan
+2500,Sanofi-Aventis Pakistan
+2600,Abbott Laboratories Pakistan
+2700,Novartis Pakistan
+2800,Pfizer Pakistan
+2900,Getz Pharma
+3100,Highnoon Laboratories
+3200,Martin Dow Pharmaceuticals
+3300,Searle Pakistan
+3400,Pakistan Tobacco Company (PTC)
+3500,Philip Morris Pakistan
+3600,Suzuki Motors Pakistan
+3700,Honda Atlas Cars Pakistan
+3800,Toyota Indus Motor Company
+3900,Pak Suzuki Motor Company
+4100,Millat Tractors
+4200,Atlas Honda
+4300,Yamaha Motor Pakistan
+4400,Master Motors
+4500,Dewan Motors
+4600,Hinopak Motors
+4700,Ghani Automobile Industries
+4800,Sazgar Engineering Works
+4900,Indus Motor Company
+5100,DG Khan Cement
+5200,Maple Leaf Cement
+5300,Bestway Cement
+5400,Cherat Cement
+5500,Fecto Cement
+5600,Flying Cement
+5700,Gharibwal Cement
+5800,Kohat Cement
+5900,Pioneer Cement
+6100,Thatta Cement
+6200,Dadabhoy Cement
+6300,Javedan Corporation
+6400,Crescent Steel and Allied Products
+6500,International Steels Limited
+6600,Amreli Steels
+6700,Aisha Steel Mills
+6800,Agha Steel Industries
+6900,Ittefaq Iron Industries
+7100,Pak Elektron Limited
+7200,Dawlance
+7300,Haier Pakistan
+7400,Waves Singer Pakistan
+7500,Orient Electronics
+7600,Pel Pakistan
+7700,Super Asia
+7800,National Foods Limited
+7900,Shan Foods
+786,Religious Services
+1313,MTag - One Network
+8000,Pakistan International Airlines (PIA)
+8100,Serene Air
+8200,Airblue
+8300,Shaheen Air (Historical)
+8400,Pakistan Railways
+8500,Daewoo Express
+8600,Faisal Movers
+8700,Niazi Express
+8800,Skyways
+8900,Bilal Travels
+9000,New Khan Road Ways
+9100,Kohistan Express
+9200,Yellow Cab
+9300,Metro Cab
+9400,Careem
+9500,Uber Pakistan
+9600,Bykea
+9700,Foodpanda
+9800,Cheetay
+1000,OLX Pakistan
+1100,Rozee.pk
+1200,Zameen.com
+1300,Daraz.pk
+1400,HomeShopping.pk
+1500,Yayvo.com
+1600,iShopping.pk
+1700,TeleShop
+1800,ChenOne
+1900,Gul Ahmed
+2000,Khaadi
+8119,K-Electric
+8500,SSGC (Sui Southern Gas)
+8800,WAPDA
+8600,SNGPL (Sui Northern Gas)
+8700,Lahore Electric Supply Company (LESCO)
+8750,Gujranwala Electric Power Company (GEPCO)
+8760,Faisalabad Electric Supply Company (FESCO)
+8770,Multan Electric Power Company (MEPCO)
+8780,Islamabad Electric Supply Company (IESCO)
+8790,Peshawar Electric Supply Company (PESCO)
+8795,Hyderabad Electric Supply Company (HESCO)
+8798,Quetta Electric Supply Company (QESCO)
+8799,Tribal Electric Supply Company (TESCO)
+8900,Pakistan Water and Power Development Authority
+8077,State Life Insurance
+8800,EFU Life Insurance
+8900,Jubilee Life Insurance
+9000,Adamjee Insurance
+9100,New Jubilee Insurance
+9200,TPL Insurance
+9300,IGI Insurance
+9400,United Insurance
+9500,Pak-Qatar Takaful
+9600,Takaful Pakistan
+9700,Pak-Kuwait Takaful
+9800,Family Takaful
+9900,Dawood Family Takaful
+8333,University of Karachi
+9200,Punjab University
+8100,LUMS (Lahore University of Management Sciences)
+8200,Institute of Business Administration (IBA) Karachi
+8300,National University of Sciences and Technology (NUST)
+8400,Government College University Lahore
+8500,University of Engineering and Technology (UET) Lahore
+8600,Quaid-i-Azam University
+8700,Pakistan Institute of Engineering and Applied Sciences (PIEAS)
+8900,Aga Khan University
+9000,Bahria University
+9300,COMSATS University
+9400,University of Central Punjab
+9500,Fast University
+9600,Beaconhouse National University
+9700,Virtual University of Pakistan
+9800,Allama Iqbal Open University
+1000,University of Peshawar
+1100,University of Balochistan
+1200,Sindh University
+1300,Mehran University of Engineering and Technology
+1400,NED University of Engineering and Technology
+2100,International Islamic University Islamabad
+2200,Fatima Jinnah Women University
+2300,Kinnaird College for Women
+2400,Lahore College for Women University
+2500,University of Health Sciences Lahore
+2600,Dow University of Health Sciences
+2700,Ziauddin University
+2800,Hamdard University
+2900,Preston University
+3100,University of Management and Technology (UMT)
+3200,Superior University
+3300,University of South Asia
+3400,Riphah International University
+3500,Foundation University
+3600,Air University
+3700,University of Gujrat
+3800,University of Sargodha
+3900,University of Agriculture Faisalabad
+4100,Islamia University Bahawalpur
+4200,BZU Multan
+4300,University of Lahore
+4400,Minhaj University
+4500,University of Wah
+4600,HITEC University
+4700,Mohammad Ali Jinnah University
+4800,Sir Syed University of Engineering and Technology
+4900,Dawood University of Engineering and Technology
+5100,Indus University
+5200,Shaheed Zulfiqar Ali Bhutto University
+5300,University of Swat
+5400,Kohat University of Science and Technology
+5500,Ghazi University
+5600,Hazara University
+5700,Abdul Wali Khan University
+5800,University of Malakand
+5900,Gomal University
+6100,Sardar Bahadur Khan Women's University
+6200,Balochistan University of Information Technology
+6300,University of Turbat
+6400,Lasbela University
+6500,Government College Women University Faisalabad
+6600,Government College University Faisalabad
+6700,University of Sialkot
+6800,Government College Women University Sialkot
+6900,University of Narowal
+7100,Shah Abdul Latif University
+7200,Sukkur IBA University
+7300,Quest University
+7400,Benazir Bhutto Shaheed University
+7500,Federal Urdu University
+7600,Karachi Institute of Economics and Technology
+7700,Jinnah University for Women
+7800,DHA Suffa University
+7900,Habib University
+32665,Facebook
+40404,Twitter
+22000,Google
+23333,Google
